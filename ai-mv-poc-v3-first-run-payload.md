@@ -111,7 +111,7 @@ Gateway 直接用這個 `runId` 建立任務狀態並送往 PF，SSE 也以它�
 | ------------------ | -------------------------------------------- | -------- |
 | `targetResolution` | `480` / `720` / `1080` / `1080_draft` / `4k` | `480`    |
 | `aspectRatio`      | `16:9` / `9:16`                              | `16:9`   |
-| `serviceLevel`     | `level0`–`level5`、`level3.0.1`、`wan3`      | `level3` |
+| `serviceLevel`     | `level3`、 `level5`、`wan3`      | `level3` |
 | `mvInfo`           | `Sing` / `Narrative` / `Auto` / `Mood`       | `Auto`   |
 
 ### `songSetting`
