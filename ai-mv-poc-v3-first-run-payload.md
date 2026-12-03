@@ -92,7 +92,7 @@ Gateway 直接用這個 `runId` 建立任務狀態並送往 PF，SSE 也以它�
 
 | 欄位          | 值                                                                           |
 | ------------- | ---------------------------------------------------------------------------- |
-| `ownerUserId` | OIDC 帳號，空白與 `-` 換成 `_` 後轉大寫（root 代理他人時用被代理者）         |
+| `ownerUserId` | OIDC 帳號，空白與 `-` 換成 `_` 後轉大寫    |
 | `app`         | 固定 `"web"`                                                                 |
 | `os`          | 依 userAgent 判斷：`windows` / `mac` / `ios` / `android` / `linux` / `other` |
 | `isPocClient` | 固定 `true`。Gateway 在 prod 一律當 `false`                                  |
