@@ -21,6 +21,7 @@
       "content": [
         { "type": "text", "text": "<chatMessage>" },
         { "type": "image", "source": { "type": "url", "value": "{\"fileId\":\"<characterFileId>\"}" } },
+        { "type": "image", "source": { "type": "url", "value": "{\"role\":\"style\",\"fileId\":\"<styleFileId>\"}" } },
         { "type": "audio", "source": { "type": "url", "value": "{\"fileId\":\"<musicFileId>\"}" } }
       ]
     }
@@ -77,11 +78,17 @@ Gateway 直接用這個 `runId` 建立任務狀態並送往 PF，SSE 也以它�
 |---|---|---|
 | `text` | 一定 | 使用者在建立頁組出的訊息 |
 | `image` | 有角色圖時，每張一個 | 角色圖 |
+| `image`（`role: "style"`） | 有風格圖時，最多一個 | 風格參考圖，排在角色圖之後 |
 | `audio` | 有上傳或選用音樂時，最多一個 | 音樂 |
 
 `source.value` 是 **JSON 字串**，內容是 `{"fileId": "..."}` 或 `{"url": "..."}` 二選一：上傳的檔案用 `fileId`，範例或連結素材用 `url`。不可同時帶兩者。
 
-音樂與角色圖只放在 content part，`forwardedProps` 裡不會有 `musicUrl`、`customCharacters`。
+風格圖多帶 `"role": "style"`，網址欄位叫 `imageUrl`（不是 `url`）：
+
+| 來源 | `source.value` |
+|---|---|
+| 上傳的檔案 | `{"role": "style", "fileId": "..."}` |
+| 範例或連結素材 | `{"role": "style", "imageUrl": "https://..."}` |
 
 ## `forwardedProps`
 
