@@ -1,4 +1,4 @@
-# ai-mv-poc-v2 第一輪 `POST /run` payload
+# AI MV v3 第一輪 `POST /run` payload
 
 建立頁按下送出後，前端送給 Gateway 的第一筆 `/run` body（demo / prod）。
 
@@ -33,7 +33,6 @@
 
     "guideMe": 1,
     "isAipoc": true,
-    "styleReferenceImage": { "fileId": "<styleFileId>" },
 
     "modelSetting": {
       "targetResolution": "480",
@@ -103,7 +102,6 @@ Gateway 直接用這個 `runId` 建立任務狀態並送往 PF，SSE 也以它�
 |---|---|---|
 | `guideMe` | 是 | `1` = Guide me，`0` = Just do it |
 | `isAipoc` | 是 | 填 `true`：新專案第一輪由 engine 在 AiPOC 建立專案記錄，名稱取 `exportSetting.title`，沒有則用 `songName`，再沒有則用日期 |
-| `styleReferenceImage` | 否 | `{ "fileId": "..." }` 或 `{ "url": "..." }`，有 fileId 時用 fileId |
 
 ### `modelSetting`
 
