@@ -21,6 +21,7 @@
       "content": [
         { "type": "text", "text": "<chatMessage>" },
         { "type": "image", "source": { "type": "url", "value": "{\"fileId\":\"<characterFileId>\"}" } },
+        { "type": "text", "text": "Style Ref:" },
         { "type": "image", "source": { "type": "url", "value": "{\"fileId\":\"<styleFileId>\"}" } },
         { "type": "audio", "source": { "type": "url", "value": "{\"fileId\":\"<musicFileId>\"}" } }
        
