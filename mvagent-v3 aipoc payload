@@ -89,7 +89,7 @@ POST https://runner.makeupar.com/ai-mv-v3/api/v3/poc_task/external/create_projec
         { "type": "image", "source": { "type": "url", "value": "{\"fileId\":\"<角色 1 的 fileId>\"}" } },
         { "type": "text", "text": "[character_2]" },
         { "type": "image", "source": { "type": "url", "value": "{\"fileId\":\"<角色 2 的 fileId>\"}" } },
-        { "type": "text", "text": "[style_1]" },
+        { "type": "text", "text": "[visual_style_1]" },
         { "type": "image", "source": { "type": "url", "value": "{\"fileId\":\"<風格圖的 fileId>\"}" } },
         { "type": "text", "text": "[music_1]" },
         { "type": "audio", "source": { "type": "url", "value": "{\"fileId\":\"<音樂的 fileId>\"}" } }
@@ -146,7 +146,7 @@ POST https://runner.makeupar.com/ai-mv-v3/api/v3/poc_task/external/create_projec
 | 素材 | 標記 | 媒體 block | 數量 |
 |---|---|---|---|
 | 角色圖 | `[character_1]`、`[character_2]`… | `image` | 0 個以上 |
-| 風格參考圖 | `[style_1]` | `image` | 最多 1 個 |
+| 風格參考圖 | `[visual_style_1]` | `image` | 最多 1 個 |
 | 音樂 | `[music_1]` | `audio` | 最多 1 個 |
 
 - 標記的編號每一類各自從 1 起算。
