@@ -11,7 +11,7 @@ POST https://runner.makeupar.com/ai-mv-v3/api/v3/poc_task/external/create_projec
 | Header | 值 |
 |---|---|
 | `Content-Type` | `application/json` |
-| `Authorization` | `Bearer <POC accessToken>`。上傳角色圖、風格圖、音樂時用的同一個 token。content 只有 `url` 素材時可省略 |
+| `Authorization` | `Bearer <POC accessToken>`。上傳角色圖、風格圖、音樂時用的同一個 token。 |
 
 ## Schema
 
